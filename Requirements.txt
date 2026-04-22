@@ -1,0 +1,14 @@
+# For machine learning
+pandas
+numpy
+matplotlib
+torch>=2.7.1+cu118
+scikit-learn
+openpyxl
+shap
+
+# For data generation
+
+numpy
+openpyxl
+ideastatica_connection_api

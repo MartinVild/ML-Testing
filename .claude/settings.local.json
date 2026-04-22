@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python OOD_detection.py)"
+    ]
+  }
+}
